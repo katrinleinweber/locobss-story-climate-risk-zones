@@ -20,10 +20,6 @@
       title: 'Boden',
     },
     {
-      key: 'bauwesen',
-      title: 'Bauwesen',
-    },
-    {
       key: 'biologische-vielfalt',
       title: 'Biologische Vielfalt',
     },
